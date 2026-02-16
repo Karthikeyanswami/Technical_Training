@@ -1,0 +1,13 @@
+var x = 10;
+console.log(x);
+var x = 500;
+console.log(x);
+var y = 60;
+console.log(y);
+y = 78;
+console.log(y);
+var city = "hyderabad";
+console.log(city);
+//city = "sec-bad";
+var dob = new Date();
+console.log(dob);
